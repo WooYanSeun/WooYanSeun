@@ -9,3 +9,6 @@ Demo Video: https://youtu.be/QF6tdO2h5do<br>
 <br>
 (2.) American Sign Language (ASL) RPG<br>
 Demo Video: https://youtu.be/Oft9slQaebA
+<br>
+(3.) Critter Clash - A Trading Card Game, Orbital 2026<br>
+Demo Video: https://youtu.be/ns6InyTZO9w
